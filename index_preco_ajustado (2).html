@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guia do Emagrecimento Saudável – E-book</title>
+  <meta name="description" content="Aprenda um método simples, saudável e sustentável para emagrecer. Guia completo com planos práticos, cardápios, listas de compras e treinos para iniciantes." />
+  <meta name="author" content="@casalnutri" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Guia do Emagrecimento Saudável – E-book" />
+  <meta property="og:description" content="Método prático e baseado em evidências para você emagrecer com saúde. Baixe agora!" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/141a24/ffffff&text=Guia+do+Emagrecimento+Saud%C3%A1vel" />
+  <meta property="og:url" content="https://seu-dominio.com/guia-emagrecimento" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0f1720; /* fundo escuro elegante */
+      --card:#151d28;
+      --text:#e8eef6;
+      --muted:#adc2d7;
+      --primary:#22c55e; /* verde saúde */
+      --primary-700:#16a34a;
+      --accent:#60a5fa; /* azul de apoio */
+      --border:#233142;
+      --shadow:0 20px 40px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:linear-gradient(180deg,#0b1118, var(--bg));color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1100px,92vw);margin-inline:auto}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.25rem;border-radius:14px;background:linear-gradient(180deg,var(--primary),var(--primary-700));color:#08110a;font-weight:800;font-size:1.05rem;box-shadow:0 12px 24px rgba(34,197,94,.25);transition:transform .12s ease,filter .2s ease}
+    .btn:hover{transform:translateY(-2px);filter:saturate(1.1)}
+    .btn--outline{background:transparent;border:1px solid var(--border);color:var(--text);box-shadow:none}
+    .badge{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .75rem;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-weight:600;font-size:.85rem;background:rgba(255,255,255,.02)}
+    header.hero{padding:32px 0 18px;border-bottom:1px solid transparent;background:
+      radial-gradient(1200px 600px at 80% -20%, rgba(34,197,94,.25), rgba(34,197,94,0) 50%),
+      radial-gradient(1000px 400px at 0% 0%, rgba(96,165,250,.15), rgba(96,165,250,0) 50%);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .logo{display:flex;align-items:center;gap:.8rem;font-weight:800;letter-spacing:.2px}
+    .logo__dot{width:12px;height:12px;border-radius:50%;background:var(--primary);box-shadow:0 0 0 6px rgba(34,197,94,.2)}
+    .hero__grid{display:grid;grid-template-columns:1.2fr .9fr;gap:40px;align-items:center;padding:38px 0}
+    .hero h1{font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1.15;margin:.3rem 0 .8rem;font-weight:900}
+    .hero p.lead{color:var(--muted);font-size:clamp(1rem,1.8vw,1.15rem);}
+    .hero .cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.2rem}
+    .book-card{background:linear-gradient(180deg,#172230,#0f1621);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .book-card__cover{aspect-ratio:3/4;border-radius:14px;background:
+      linear-gradient(160deg,#1f2937,#111827 40%),
+      radial-gradient(100% 60% at 50% 0%, rgba(34,197,94,.25), transparent 60%);
+      position:relative;overflow:hidden;border:1px solid #213042}
+    .book-card__cover::after{content:"Guia do Emagrecimento\A SAUDÁVEL";white-space:pre;position:absolute;inset:18px;display:block;font-weight:900;line-height:1.05;letter-spacing:.5px;font-size:clamp(1.2rem,2.2vw,1.8rem);color:#eaffef}
+    .trust{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.1rem;color:var(--muted);font-size:.9rem}
+    .trust__item{display:flex;align-items:center;gap:.45rem}
+
+    .section{padding:56px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    .card h3{margin:0 0 .5rem;font-size:1.05rem}
+    .card p{margin:0;color:var(--muted)}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+
+    .price{display:flex;align-items:baseline;gap:.6rem;margin-top:.6rem}
+    .price .now{font-size:2rem;font-weight:900}
+    .price .old{color:var(--muted);text-decoration:line-through}
+
+    .list{display:grid;gap:.7rem;margin:1rem 0 0;padding:0;list-style:none}
+    .list li{display:flex;align-items:flex-start;gap:.6rem}
+    .list li::before{content:"✔";margin-top:.1rem;font-weight:900;color:var(--primary)}
+
+    .testimonial{background:linear-gradient(180deg,#111925,#0f1621);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+
+    .faq details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+    .faq details+details{margin-top:12px}
+    .faq summary{cursor:pointer;font-weight:700}
+    .faq p{color:var(--muted)}
+
+    footer{padding:40px 0;border-top:1px solid var(--border);color:#9fb3c8}
+    footer a{color:#9fb3c8;text-decoration:underline}
+
+    /* Sticky CTA for Instagram traffic */
+    .sticky{position:sticky;bottom:16px;display:flex;justify-content:center;z-index:50}
+    .sticky .bar{display:flex;align-items:center;gap:.9rem;background:rgba(13,20,30,.92);backdrop-filter:blur(6px);border:1px solid var(--border);box-shadow:var(--shadow);padding:10px 12px;border-radius:999px}
+    .sticky .bar span{font-weight:700;color:#dbe7f3}
+
+    /* Responsive */
+    @media (max-width: 940px){
+      .hero__grid{grid-template-columns:1fr;gap:20px}
+      .cards{grid-template-columns:1fr 1fr}
+      .grid-2{grid-template-columns:1fr}
+    }
+    @media (max-width: 600px){
+      .cards{grid-template-columns:1fr}
+      .btn{width:100%}
+      .sticky{bottom:10px}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <nav class="nav">
+        <a class="logo" href="#top" aria-label="Início">
+          <span class="logo__dot"></span>
+          <span>Guia do Emagrecimento <span style="color:var(--primary)">Saudável</span></span>
+        </a>
+        <div>
+          <a class="btn btn--outline" href="#oferta">Quero o Guia</a>
+        </div>
+      </nav>
+
+      <div class="hero__grid">
+        <div>
+          <span class="badge">Novo • Método prático baseado em evidências</span>
+          <h1>Emagreça com saúde e sem dietas malucas.</h1>
+          <p class="lead">Um e-book direto ao ponto com estratégias simples para perder gordura, manter massa muscular e organizar sua rotina alimentar. Cardápios, listas de compras, receitas e treinos para iniciantes.</p>
+          <div class="cta">
+            <a class="btn" href="https://hotm.art/OdFIXD0r" target="_blank" rel="noopener">Comprar agora</a>
+            <a class="btn btn--outline" href="#conteudo">Ver o que você recebe</a>
+          </div>
+          <div class="trust">
+            <div class="trust__item">⚡ Acesso imediato</div>
+            <div class="trust__item">🔒 Pagamento 100% seguro (Hotmart)</div>
+            <div class="trust__item">📱 Ideal para aprender no celular</div>
+          </div>
+        </div>
+        <div class="book-card">
+          <div class="book-card__cover" aria-label="Capa do e-book (mockup)"></div>
+          <div style="padding:14px 6px 0;color:var(--muted);font-size:.9rem">Formato: PDF • 180+ páginas • Acesso vitalício</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Benefícios principais -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <h2 style="margin:0 0 16px;font-size:1.7rem">Por que este guia funciona</h2>
+        <p style="color:var(--muted);margin:0 0 20px">Nada de promessas mirabolantes. Você terá um passo a passo realista e sustentável para emagrecer mantendo a saúde e o prazer em comer.</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Planejamento simples</h3>
+            <p>Aprenda a montar sua rotina alimentar e treinos de forma prática, mesmo com pouco tempo.</p>
+          </div>
+          <div class="card">
+            <h3>Cardápios e receitas</h3>
+            <p>Protocolos flexíveis, listas de compras e receitas fáceis para o dia a dia.</p>
+          </div>
+          <div class="card">
+            <h3>Base científica</h3>
+            <p>Conteúdo revisado com referências atualizadas para você confiar no processo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O que você recebe -->
+    <section class="section" id="conteudo">
+      <div class="container grid-2">
+        <div>
+          <h2 style="margin:0 0 12px;font-size:1.7rem">O que você vai receber</h2>
+          <ul class="list">
+            <li>Guia completo em PDF (180+ páginas) com passo a passo.</li>
+            <li>Planilhas de planejamento semanal de refeições.</li>
+            <li>Cardápios com diferentes faixas calóricas.</li>
+            <li>Listas de compras e organização da despensa.</li>
+            <li>Receitas práticas (café da manhã, almoço, jantar e lanches).</li>
+            <li>Protocolos de treino para iniciantes (em casa e na academia).</li>
+            <li>Estratégias para vencer a fome emocional e manter a consistência.</li>
+          </ul>
+        </div>
+        <div class="testimonial">
+          <p style="margin:0 0 10px;color:#d9e7f5">“Perdi 6,3 kg em 7 semanas. O guia me ajudou a organizar as refeições sem passar fome. As listas de compras e receitas são excelentes!”</p>
+          <div style="display:flex;align-items:center;gap:.7rem;color:var(--muted)">
+            <span style="font-weight:700;color:#eaf2fb">Camila S.</span>
+            <span>•</span>
+            <span>Leitora verificada</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Autores -->
+    <section class="section" id="autores">
+      <div class="container grid-2">
+        <div>
+          <h2 style="margin:0 0 12px;font-size:1.7rem">Quem está por trás do guia</h2>
+          <p style="color:var(--muted)">@casalnutri – conteúdo de nutrição com linguagem simples e foco em resultados. Mais de 100 mil seguidores impactados com dicas práticas para saúde, emagrecimento e performance.</p>
+          <ul class="list">
+            <li>Linguagem acessível: sem “nutriquês”.</li>
+            <li>Abordagem que respeita sua rotina e preferências.</li>
+            <li>Ferramentas para manter a consistência a longo prazo.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Garantia de 7 dias</h3>
+          <p>Se o conteúdo não te ajudar, você pode solicitar reembolso em até 7 dias pela Hotmart. Simples e sem complicação.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oferta -->
+    <section class="section" id="oferta">
+      <div class="container grid-2" style="align-items:stretch">
+        <div class="card" style="display:flex;flex-direction:column;justify-content:center">
+          <h2 style="margin:0 0 8px;font-size:1.9rem">Oferta de lançamento</h2>
+          <p style="color:var(--muted);margin:0 0 .6rem">Aproveite o valor promocional de lançamento por tempo limitado.</p>
+          <div class="price">
+            <span class="now">R$ 9,99</span>
+            <span class="old">R$ 39,99</span>
+            <span class="badge">Economize 33%</span>
+          </div>
+          <ul class="list">
+            <li>Acesso imediato após a compra.</li>
+            <li>Atualizações futuras incluídas.</li>
+            <li>Garantia incondicional de 7 dias.</li>
+          </ul>
+          <div style="margin-top:1rem">
+            <a class="btn" href="https://hotm.art/OdFIXD0r" target="_blank" rel="noopener" aria-label="Comprar agora na Hotmart">Comprar agora</a>
+          </div>
+          <p style="color:var(--muted);font-size:.9rem;margin:.8rem 0 0">Pagamento 100% seguro via Hotmart. Aceitamos Pix, cartão e boleto.</p>
+        </div>
+        <div class="card faq">
+          <h3 style="margin:0 0 12px">Perguntas frequentes</h3>
+          <details>
+            <summary>Como recebo o e-book?</summary>
+            <p>Após a compra pela Hotmart, você recebe o acesso por e-mail e pode baixar o PDF imediatamente.</p>
+          </details>
+          <details>
+            <summary>Funciona para iniciantes?</summary>
+            <p>Sim. O guia foi pensado para quem está começando e quer resultados de forma segura.</p>
+          </details>
+          <details>
+            <summary>Posso ler no celular?</summary>
+            <p>Sim! O PDF foi otimizado para leitura no celular, tablet e computador.</p>
+          </details>
+          <details>
+            <summary>Tenho suporte?</summary>
+            <p>Você pode entrar em contato pelo Instagram <strong>@casalnutri</strong> para dúvidas gerais sobre o material.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky CTA otimizado para link na bio -->
+  <div class="sticky">
+    <div class="bar">
+      <span>Pronto(a) para começar?</span>
+      <a class="btn" href="https://hotm.art/OdFIXD0r" target="_blank" rel="noopener">Comprar agora</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container" style="display:grid;gap:.8rem">
+      <div>
+        <small>© <span id="year"></span> Guia do Emagrecimento Saudável • @casalnutri</small>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem">
+        <a href="#" aria-label="Termos de uso">Termos</a>
+        <a href="#" aria-label="Política de privacidade">Privacidade</a>
+        <a href="https://www.instagram.com/casalnutri" target="_blank" rel="noopener" aria-label="Instagram CasalNutri">Instagram</a>
+      </div>
+      <small style="color:#8aa0b6">Aviso legal: Este material possui caráter educativo e não substitui acompanhamento individual com profissional de saúde.</small>
+    </div>
+  </footer>
+
+  <script>
+    // Atualiza o ano automaticamente
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Rolagem suave
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const href=a.getAttribute('href');
+        if(href==='#' || href.startsWith('#')){
+          e.preventDefault();
+          const el=document.querySelector(href);
+          if(el){el.scrollIntoView({behavior:'smooth', block:'start'});}
+        }
+      })
+    })
+  </script>
+
+  <!-- Pixels/Analytics (opcional – substitua pelos seus IDs) -->
+  <!-- Meta Pixel
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'SEU_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=SEU_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+  -->
+
+  <!-- Google Analytics 4
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);} gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+</body>
+</html>
